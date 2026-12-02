@@ -1,0 +1,18 @@
+{
+  "name": "cssutils",
+  "version": "1.0.0",
+  "title": "مكتبة cssutils للغة APL",
+  "description": "أدوات CSS. كلمات عربية للغة APL تلف حزمة cssutils.",
+  "entry": "cssutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cssutils"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cssutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cssutils"
+}
